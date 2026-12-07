@@ -22,20 +22,20 @@
     },
     "prettier": "@elgato/prettier-config",
     "dependencies": {
-        "@elgato/streamdeck": "3.0.4"
+        "@elgato/streamdeck": "3.0.6"
     },
     "devDependencies": {
-        "@elgato/cli": "1.10.4",
+        "@elgato/cli": "1.10.5",
         "@elgato/eslint-config": "0.3.2",
         "@elgato/prettier-config": "0.3.3",
         "@eslint/js": "10.0.1",
-        "@types/node": "26.6.6",
-        "@zip.js/zip.js": "2.24.0",
+        "@types/node": "26.6.11",
+        "@zip.js/zip.js": "2.25.1",
         "esbuild": "0.28.2",
-        "eslint": "10.14.0",
-        "eslint-plugin-jsdoc": "65.4.2",
-        "prettier": "3.9.10",
+        "eslint": "10.16.0",
+        "eslint-plugin-jsdoc": "65.6.1",
+        "prettier": "3.10.1",
         "typescript": "5.9.3",
-        "typescript-eslint": "8.72.1"
+        "typescript-eslint": "8.74.0"
     }
 }
