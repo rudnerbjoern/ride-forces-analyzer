@@ -19,11 +19,11 @@
     "test:stream-deck": "npm run test --workspace plugins/stream-deck"
   },
   "devDependencies": {
-    "@cspell/dict-de-de": "4.1.3",
+    "@cspell/dict-de-de": "4.1.4",
     "@cspell/dict-fr-fr": "2.3.2",
-    "cspell": "10.4.0",
+    "cspell": "10.6.0",
     "markdown-it": "15.0.3",
-    "markdownlint-cli2": "0.24.0",
+    "markdownlint-cli2": "0.24.2",
     "pyright": "1.1.414"
   },
   "overrides": {
